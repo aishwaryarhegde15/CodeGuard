@@ -17,6 +17,7 @@ aioredis
 slowapi
 
 python-multipart
+fpdf2
 
 bandit
 pylint
@@ -25,3 +26,7 @@ httpx
 python-dotenv
 
 structlog
+
+# Testing
+pytest
+pytest-asyncio

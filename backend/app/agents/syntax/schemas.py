@@ -1,12 +1,14 @@
 from pydantic import BaseModel
-from typing import List, Dict, Any
+from typing import List, Dict, Any, Optional
 
 class SyntaxIssue(BaseModel):
-    line: int
-    message: str
+    type: str
     severity: str
+    message: str
+    line: Optional[int] = None
 
-class SyntaxResult(BaseModel):
+class SyntaxAnalysisResponse(BaseModel):
     agent: str = "syntax"
     issues: List[SyntaxIssue]
     summary: Dict[str, Any]
+    error: Optional[str] = None
